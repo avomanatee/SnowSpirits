@@ -278,6 +278,132 @@ Transform:
   - {fileID: 922818912}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1001 &208503127
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: 5617549413b31f44998e9470e7d09a4a, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 47
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 5617549413b31f44998e9470e7d09a4a, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.4
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 5617549413b31f44998e9470e7d09a4a, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 51.2
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 5617549413b31f44998e9470e7d09a4a, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.6873363
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 5617549413b31f44998e9470e7d09a4a, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.0003263448
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 5617549413b31f44998e9470e7d09a4a, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0.7263137
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 5617549413b31f44998e9470e7d09a4a, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0.0060885837
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 5617549413b31f44998e9470e7d09a4a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0.481
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 5617549413b31f44998e9470e7d09a4a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 93.157
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 5617549413b31f44998e9470e7d09a4a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: -0.507
+      objectReference: {fileID: 0}
+    - target: {fileID: -7918335002988649766, guid: 5617549413b31f44998e9470e7d09a4a, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: c92899d249610b945956b55a9b505d35, type: 2}
+    - target: {fileID: 919132149155446097, guid: 5617549413b31f44998e9470e7d09a4a, type: 3}
+      propertyPath: m_Name
+      value: SnowscapeGround_v02 (6)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects:
+    - {fileID: -8700617353114198275, guid: 5617549413b31f44998e9470e7d09a4a, type: 3}
+    - {fileID: 65702495048144492, guid: 5617549413b31f44998e9470e7d09a4a, type: 3}
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 5617549413b31f44998e9470e7d09a4a, type: 3}
+--- !u!1001 &258992224
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: 5617549413b31f44998e9470e7d09a4a, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -53.6
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 5617549413b31f44998e9470e7d09a4a, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.4
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 5617549413b31f44998e9470e7d09a4a, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -36.5
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 5617549413b31f44998e9470e7d09a4a, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.6873363
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 5617549413b31f44998e9470e7d09a4a, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.0003263448
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 5617549413b31f44998e9470e7d09a4a, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0.7263137
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 5617549413b31f44998e9470e7d09a4a, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0.0060885837
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 5617549413b31f44998e9470e7d09a4a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0.481
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 5617549413b31f44998e9470e7d09a4a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 93.157
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 5617549413b31f44998e9470e7d09a4a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: -0.507
+      objectReference: {fileID: 0}
+    - target: {fileID: -7918335002988649766, guid: 5617549413b31f44998e9470e7d09a4a, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: c92899d249610b945956b55a9b505d35, type: 2}
+    - target: {fileID: 919132149155446097, guid: 5617549413b31f44998e9470e7d09a4a, type: 3}
+      propertyPath: m_Name
+      value: SnowscapeGround_v02 (3)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects:
+    - {fileID: -8700617353114198275, guid: 5617549413b31f44998e9470e7d09a4a, type: 3}
+    - {fileID: 65702495048144492, guid: 5617549413b31f44998e9470e7d09a4a, type: 3}
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 5617549413b31f44998e9470e7d09a4a, type: 3}
 --- !u!1 &330585543
 GameObject:
   m_ObjectHideFlags: 0
@@ -729,6 +855,132 @@ MonoBehaviour:
   m_ShadowLayerMask: 1
   m_RenderingLayers: 1
   m_ShadowRenderingLayers: 1
+--- !u!1001 &511834287
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: 5617549413b31f44998e9470e7d09a4a, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -46.3
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 5617549413b31f44998e9470e7d09a4a, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.8
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 5617549413b31f44998e9470e7d09a4a, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 48.3
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 5617549413b31f44998e9470e7d09a4a, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.6873363
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 5617549413b31f44998e9470e7d09a4a, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.0003263448
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 5617549413b31f44998e9470e7d09a4a, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0.7263137
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 5617549413b31f44998e9470e7d09a4a, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0.0060885837
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 5617549413b31f44998e9470e7d09a4a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0.481
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 5617549413b31f44998e9470e7d09a4a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 93.157
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 5617549413b31f44998e9470e7d09a4a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: -0.507
+      objectReference: {fileID: 0}
+    - target: {fileID: -7918335002988649766, guid: 5617549413b31f44998e9470e7d09a4a, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: c92899d249610b945956b55a9b505d35, type: 2}
+    - target: {fileID: 919132149155446097, guid: 5617549413b31f44998e9470e7d09a4a, type: 3}
+      propertyPath: m_Name
+      value: SnowscapeGround_v02 (8)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects:
+    - {fileID: -8700617353114198275, guid: 5617549413b31f44998e9470e7d09a4a, type: 3}
+    - {fileID: 65702495048144492, guid: 5617549413b31f44998e9470e7d09a4a, type: 3}
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 5617549413b31f44998e9470e7d09a4a, type: 3}
+--- !u!1001 &648532517
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: 5617549413b31f44998e9470e7d09a4a, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -4.5
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 5617549413b31f44998e9470e7d09a4a, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.7
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 5617549413b31f44998e9470e7d09a4a, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 46
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 5617549413b31f44998e9470e7d09a4a, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.6873363
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 5617549413b31f44998e9470e7d09a4a, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.0003263448
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 5617549413b31f44998e9470e7d09a4a, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0.7263137
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 5617549413b31f44998e9470e7d09a4a, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0.0060885837
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 5617549413b31f44998e9470e7d09a4a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0.481
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 5617549413b31f44998e9470e7d09a4a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 93.157
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 5617549413b31f44998e9470e7d09a4a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: -0.507
+      objectReference: {fileID: 0}
+    - target: {fileID: -7918335002988649766, guid: 5617549413b31f44998e9470e7d09a4a, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: c92899d249610b945956b55a9b505d35, type: 2}
+    - target: {fileID: 919132149155446097, guid: 5617549413b31f44998e9470e7d09a4a, type: 3}
+      propertyPath: m_Name
+      value: SnowscapeGround_v02 (7)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects:
+    - {fileID: -8700617353114198275, guid: 5617549413b31f44998e9470e7d09a4a, type: 3}
+    - {fileID: 65702495048144492, guid: 5617549413b31f44998e9470e7d09a4a, type: 3}
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 5617549413b31f44998e9470e7d09a4a, type: 3}
 --- !u!1 &832575517
 GameObject:
   m_ObjectHideFlags: 0
@@ -824,6 +1076,207 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerCamera
   player: {fileID: 155630465}
+--- !u!1001 &1335672721
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: 5617549413b31f44998e9470e7d09a4a, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -6.1198444
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 5617549413b31f44998e9470e7d09a4a, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.020877957
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 5617549413b31f44998e9470e7d09a4a, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -39.151993
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 5617549413b31f44998e9470e7d09a4a, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.6873363
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 5617549413b31f44998e9470e7d09a4a, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.0003263448
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 5617549413b31f44998e9470e7d09a4a, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0.7263137
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 5617549413b31f44998e9470e7d09a4a, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0.0060885837
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 5617549413b31f44998e9470e7d09a4a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0.481
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 5617549413b31f44998e9470e7d09a4a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 93.157
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 5617549413b31f44998e9470e7d09a4a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: -0.507
+      objectReference: {fileID: 0}
+    - target: {fileID: -7918335002988649766, guid: 5617549413b31f44998e9470e7d09a4a, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: c92899d249610b945956b55a9b505d35, type: 2}
+    - target: {fileID: -4292154010595695564, guid: 5617549413b31f44998e9470e7d09a4a, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -49.6
+      objectReference: {fileID: 0}
+    - target: {fileID: -4292154010595695564, guid: 5617549413b31f44998e9470e7d09a4a, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -0.7
+      objectReference: {fileID: 0}
+    - target: {fileID: -4292154010595695564, guid: 5617549413b31f44998e9470e7d09a4a, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -48.4
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 5617549413b31f44998e9470e7d09a4a, type: 3}
+      propertyPath: m_Name
+      value: SnowscapeGround_v02 (2)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects:
+    - {fileID: -8700617353114198275, guid: 5617549413b31f44998e9470e7d09a4a, type: 3}
+    - {fileID: 65702495048144492, guid: 5617549413b31f44998e9470e7d09a4a, type: 3}
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 5617549413b31f44998e9470e7d09a4a, type: 3}
+--- !u!1001 &1843695611
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: 5617549413b31f44998e9470e7d09a4a, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 41.93
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 5617549413b31f44998e9470e7d09a4a, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -0.39
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 5617549413b31f44998e9470e7d09a4a, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -41.76
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 5617549413b31f44998e9470e7d09a4a, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.6873363
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 5617549413b31f44998e9470e7d09a4a, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.0003263448
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 5617549413b31f44998e9470e7d09a4a, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0.7263137
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 5617549413b31f44998e9470e7d09a4a, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0.0060885837
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 5617549413b31f44998e9470e7d09a4a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0.481
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 5617549413b31f44998e9470e7d09a4a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 93.157
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 5617549413b31f44998e9470e7d09a4a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: -0.507
+      objectReference: {fileID: 0}
+    - target: {fileID: -7918335002988649766, guid: 5617549413b31f44998e9470e7d09a4a, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: c92899d249610b945956b55a9b505d35, type: 2}
+    - target: {fileID: 919132149155446097, guid: 5617549413b31f44998e9470e7d09a4a, type: 3}
+      propertyPath: m_Name
+      value: SnowscapeGround_v02 (4)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects:
+    - {fileID: -8700617353114198275, guid: 5617549413b31f44998e9470e7d09a4a, type: 3}
+    - {fileID: 65702495048144492, guid: 5617549413b31f44998e9470e7d09a4a, type: 3}
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 5617549413b31f44998e9470e7d09a4a, type: 3}
+--- !u!1001 &1976192664
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: 5617549413b31f44998e9470e7d09a4a, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -6.1198444
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 5617549413b31f44998e9470e7d09a4a, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.020877957
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 5617549413b31f44998e9470e7d09a4a, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -39.151993
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 5617549413b31f44998e9470e7d09a4a, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.6873363
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 5617549413b31f44998e9470e7d09a4a, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.0003263448
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 5617549413b31f44998e9470e7d09a4a, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0.7263137
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 5617549413b31f44998e9470e7d09a4a, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0.0060885837
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 5617549413b31f44998e9470e7d09a4a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0.481
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 5617549413b31f44998e9470e7d09a4a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 93.157
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 5617549413b31f44998e9470e7d09a4a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: -0.507
+      objectReference: {fileID: 0}
+    - target: {fileID: -7918335002988649766, guid: 5617549413b31f44998e9470e7d09a4a, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: c92899d249610b945956b55a9b505d35, type: 2}
+    - target: {fileID: 919132149155446097, guid: 5617549413b31f44998e9470e7d09a4a, type: 3}
+      propertyPath: m_Name
+      value: SnowscapeGround_v02 (1)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects:
+    - {fileID: -8700617353114198275, guid: 5617549413b31f44998e9470e7d09a4a, type: 3}
+    - {fileID: 65702495048144492, guid: 5617549413b31f44998e9470e7d09a4a, type: 3}
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 5617549413b31f44998e9470e7d09a4a, type: 3}
 --- !u!1 &2015752611
 GameObject:
   m_ObjectHideFlags: 0
@@ -950,6 +1403,70 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DoorHandler
   m_animator: {fileID: 370971759}
+  m_interactCooldown: 0
+--- !u!1001 &2083607634
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: 5617549413b31f44998e9470e7d09a4a, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 44.6
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 5617549413b31f44998e9470e7d09a4a, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 5617549413b31f44998e9470e7d09a4a, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 7.1
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 5617549413b31f44998e9470e7d09a4a, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.6873363
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 5617549413b31f44998e9470e7d09a4a, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.0003263448
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 5617549413b31f44998e9470e7d09a4a, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0.7263137
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 5617549413b31f44998e9470e7d09a4a, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0.0060885837
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 5617549413b31f44998e9470e7d09a4a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0.481
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 5617549413b31f44998e9470e7d09a4a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 93.157
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 5617549413b31f44998e9470e7d09a4a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: -0.507
+      objectReference: {fileID: 0}
+    - target: {fileID: -7918335002988649766, guid: 5617549413b31f44998e9470e7d09a4a, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: c92899d249610b945956b55a9b505d35, type: 2}
+    - target: {fileID: 919132149155446097, guid: 5617549413b31f44998e9470e7d09a4a, type: 3}
+      propertyPath: m_Name
+      value: SnowscapeGround_v02 (5)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects:
+    - {fileID: -8700617353114198275, guid: 5617549413b31f44998e9470e7d09a4a, type: 3}
+    - {fileID: 65702495048144492, guid: 5617549413b31f44998e9470e7d09a4a, type: 3}
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 5617549413b31f44998e9470e7d09a4a, type: 3}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
@@ -959,3 +1476,11 @@ SceneRoots:
   - {fileID: 361803586}
   - {fileID: 155630465}
   - {fileID: 370971760}
+  - {fileID: 1976192664}
+  - {fileID: 1843695611}
+  - {fileID: 2083607634}
+  - {fileID: 208503127}
+  - {fileID: 648532517}
+  - {fileID: 511834287}
+  - {fileID: 258992224}
+  - {fileID: 1335672721}
