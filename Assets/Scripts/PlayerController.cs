@@ -12,7 +12,8 @@ public class PlayerController : MonoBehaviour
     //[SerializeField] FirstPersonPlayerInput playerInput;
     void Start()
     {
-        baseMoveSpeed = 15.0f;
+        baseMoveSpeed = 10.0f;
+        Cursor.lockState = CursorLockMode.Locked;
     }
 
     // Update is called once per frame
