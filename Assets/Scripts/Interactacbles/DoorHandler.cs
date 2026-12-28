@@ -1,0 +1,42 @@
+using UnityEngine;
+
+public class DoorHandler : MonoBehaviour
+{
+    [SerializeField] private Animator m_animator;
+    private bool m_isOpen;
+    [SerializeField] private float m_interactCooldown;
+    private void Start()
+    {
+        m_isOpen = false;
+        m_interactCooldown = 0.5f;
+    }
+
+    private void Update()
+    {
+        if (m_interactCooldown > 0.0f)
+        {
+            m_interactCooldown -= Time.deltaTime;
+        }
+    }
+    public void Interact()
+    {
+        // Simple open close check for door animation controller. Check if true/false, set the bool and set the animator bool.
+
+        if (m_interactCooldown > 0.0f) return; // Return if interactable is on cooldown.
+        if (!m_isOpen)
+        {
+            m_isOpen = true;
+            m_animator.SetBool("IsOpen", true);
+        }
+        else
+        {
+            m_isOpen = false;
+            m_animator.SetBool("IsOpen", false);
+        }
+    }
+
+    private void UpdateCooldown()
+    {
+        m_interactCooldown = 0.5f;
+    }
+}

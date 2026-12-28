@@ -2,7 +2,7 @@ using UnityEngine;
 
 public class PlayerCamera : MonoBehaviour
 {
-    private Transform player;
+    [SerializeField] private Transform player;
     private float mouseSensitivity;
     private float cameraVerticalRotation;
 

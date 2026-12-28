@@ -6,7 +6,7 @@ public class PlayerController : MonoBehaviour
     public enum InteractState { Interacting, Not_Interacting };
 
     [SerializeField] GameObject other; 
-    private InteractState interactState; 
+    [SerializeField] private InteractState interactState; 
     [SerializeField] private GameObject head;
 
     //[SerializeField] FirstPersonPlayerInput playerInput;
@@ -21,8 +21,9 @@ public class PlayerController : MonoBehaviour
         //movement
         transform.position += transform.forward * Input.GetAxis("Vertical") * baseMoveSpeed * Time.deltaTime;
         transform.position += transform.right * Input.GetAxis("Horizontal") * baseMoveSpeed * Time.deltaTime;
-        if (Input.GetKey(KeyCode.E) && interactState == InteractState.Interacting)
+        if (Input.GetKeyUp(KeyCode.E) && interactState == InteractState.Interacting)
         {
+            Debug.Log("Interact!!!");
             other.gameObject.SendMessage("Interact");
         }
     }
@@ -43,6 +44,7 @@ public class PlayerController : MonoBehaviour
         else
         {
             interactState = InteractState.Not_Interacting;
+            other = null;
             Debug.DrawRay(head.transform.position, head.transform.TransformDirection(Vector3.forward) * 5, Color.blue);
         }
     }
