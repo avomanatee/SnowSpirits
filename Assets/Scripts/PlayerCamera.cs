@@ -11,7 +11,7 @@ public class PlayerCamera : MonoBehaviour
     {
         mouseSensitivity = 3f;
     }
-
+    // Super meaningful comment
     // Update is called once per frame
     void Update()
     {
