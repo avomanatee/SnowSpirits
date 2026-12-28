@@ -2,8 +2,8 @@ using UnityEngine;
 
 public class PlayerCamera : MonoBehaviour
 {
-    public Transform player;
-    public float mouseSensitivity;
+    private Transform player;
+    private float mouseSensitivity;
     private float cameraVerticalRotation;
 
     // Start is called before the first frame update
