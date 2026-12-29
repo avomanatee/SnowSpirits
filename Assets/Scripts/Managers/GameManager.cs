@@ -15,11 +15,13 @@ public class GameManager : MonoBehaviour
     private float m_gameTime;
     private int m_visitorIndex;
     private bool m_visitorEvent;
+    private bool m_stopEvents;
     void Start()
     {
         m_gameTime = 0;
         m_visitorIndex = 0;
         m_visitorEvent = false;
+        m_stopEvents = false;
     }
 
     // Increment gametime when no events are happening. When an event occurs, go into
@@ -27,7 +29,7 @@ public class GameManager : MonoBehaviour
     {
         m_gameTime += Time.deltaTime;
 
-        if (m_gameTime >= 5.0f)
+        if (m_gameTime >= 5.0f && !m_stopEvents)
         {
             if (!m_visitorEvent)
             {
@@ -46,6 +48,7 @@ public class GameManager : MonoBehaviour
     {
         if (m_visitors[m_visitorIndex + 1] == null)
         {
+            m_stopEvents = true;
             return;
         }
 

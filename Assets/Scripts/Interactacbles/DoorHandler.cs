@@ -3,7 +3,7 @@ using UnityEngine;
 public class DoorHandler : MonoBehaviour
 {
     [SerializeField] private Animator m_animator;
-    private bool m_isOpen;
+    [SerializeField] private bool m_isOpen;
     [SerializeField] private float m_interactCooldown;
     private void Start()
     {

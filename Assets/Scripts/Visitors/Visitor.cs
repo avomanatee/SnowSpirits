@@ -5,6 +5,7 @@ public class Visitor : MonoBehaviour
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     [SerializeField] private GameManager m_gameManager;
     [SerializeField] private GameObject m_player;
+    [SerializeField] private DoorHandler m_door;
 
     [SerializeField] private float m_temperature;
     [SerializeField] private int m_logs;
@@ -53,10 +54,9 @@ public class Visitor : MonoBehaviour
 
     public void WaitForAnswer()
     {
-        if (m_gameManager.GetDoor().GetComponent<DoorHandler>().IsOpen())
+        if (m_door.IsOpen())
         {
             Accept();
-   
         }
     }
 }
