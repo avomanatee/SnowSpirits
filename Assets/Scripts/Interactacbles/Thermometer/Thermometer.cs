@@ -7,14 +7,14 @@ public class Thermometer : MonoBehaviour
     [SerializeField] private Transform m_maximumTransform;
 
     [SerializeField] private float m_temperature;
-    private float m_minimum;
+    //private float m_minimum;
     private float m_maximum;
     private float m_thermometerTarget;
 
     // Create a minimum, and maximum for our thermometer mercury liquid
     void Start()
     {
-        m_minimum = -2.0f; 
+        //m_minimum = -2.0f; 
         m_maximum = 2.0f;
         transform.localPosition = m_minimumTransform.localPosition; // Set the liquid to the minimum location
     }
