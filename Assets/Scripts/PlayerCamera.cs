@@ -25,3 +25,5 @@ public class PlayerCamera : MonoBehaviour
         player.Rotate(Vector3.up * inputX);
     }
 }
+
+//beep boop
