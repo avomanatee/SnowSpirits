@@ -6,23 +6,68 @@ public class GameManager : MonoBehaviour
 {
     // Start is called once before the first execution of Update after the MonoBehaviour is created
 
-    public GameObject Player { get; set; }
+    [SerializeField] public GameObject Player;
     [SerializeField] private List<Visitor> m_visitors;
+    [SerializeField] private Transform m_doorLocation;
+    [SerializeField] private GameObject m_door;
+    [SerializeField] private GameObject m_curtains;
+
+    private float m_gameTime;
     private int m_visitorIndex;
+    private bool m_visitorEvent;
     void Start()
     {
+        m_gameTime = 0;
         m_visitorIndex = 0;
+        m_visitorEvent = false;
     }
 
-    // Update is called once per frame
+    // Increment gametime when no events are happening. When an event occurs, go into
     void Update()
     {
-        
+        m_gameTime += Time.deltaTime;
+
+        if (m_gameTime >= 5.0f)
+        {
+            if (!m_visitorEvent)
+            {
+                m_visitorEvent = true;
+            }
+        }
+
+        while (m_visitorEvent)
+        {
+            if (m_visitors[m_visitorIndex] != null) m_visitors[m_visitorIndex].ArriveAtDoor();
+        }
+
     }
 
     public void IncrementVisitorIndex()
     {
+        if (m_visitors[m_visitorIndex + 1] == null)
+        {
+            return;
+        }
+
         m_visitorIndex++;
     }
 
+    public Transform GetDoorLocation()
+    {
+        return m_doorLocation;
+    }
+
+    public GameObject GetDoor()
+    {
+        return m_door;
+    }
+    public GameObject GetCurtains()
+    {
+        return m_curtains;
+    }
+    public void HandleVisitorEvent()
+    {
+        m_visitorEvent = false;
+        m_gameTime = 0.0f;
+    }
 }

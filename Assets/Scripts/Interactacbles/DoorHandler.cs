@@ -27,14 +27,20 @@ public class DoorHandler : MonoBehaviour
         {
             m_isOpen = true;
             m_animator.SetBool("IsOpen", true);
+            UpdateCooldown();
         }
         else
         {
             m_isOpen = false;
             m_animator.SetBool("IsOpen", false);
+            UpdateCooldown();
         }
     }
 
+    public bool IsOpen()
+    {
+        return m_isOpen;
+    }
     private void UpdateCooldown()
     {
         m_interactCooldown = 0.5f;
