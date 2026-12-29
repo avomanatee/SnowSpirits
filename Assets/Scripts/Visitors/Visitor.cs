@@ -4,7 +4,7 @@ public class Visitor : MonoBehaviour
 {
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     [SerializeField] private GameManager m_gameManager;
-    private GameObject m_player;
+    [SerializeField] private GameObject m_player;
 
     [SerializeField] private float m_temperature;
     [SerializeField] private int m_logs;
@@ -19,14 +19,14 @@ public class Visitor : MonoBehaviour
     void Start()
     {
         m_gameManager = GameObject.Find("GameManager").GetComponent<GameManager>();
-        m_player = m_gameManager.Player;
+        //m_player = m_gameManager.Player;
         m_doorLocation = m_gameManager.GetDoorLocation();
     }
 
     // Update is called once per frame
     void Update()
     {
-        transform.LookAt(m_player.transform, transform.forward);
+        transform.LookAt(m_player.transform);
     }
 
     public void ArriveAtDoor()
