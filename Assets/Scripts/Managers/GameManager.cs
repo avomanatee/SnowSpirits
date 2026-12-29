@@ -7,7 +7,7 @@ public class GameManager : MonoBehaviour
     // Start is called once before the first execution of Update after the MonoBehaviour is created
 
     [SerializeField] public GameObject Player;
-    [SerializeField] private List<Visitor> m_visitors;
+    [SerializeField] private List<GameObject> m_visitors;
     [SerializeField] private Transform m_doorLocation;
     [SerializeField] private GameObject m_door;
     [SerializeField] private GameObject m_curtains;
@@ -39,7 +39,7 @@ public class GameManager : MonoBehaviour
 
         while (m_visitorEvent)
         {
-            if (m_visitors[m_visitorIndex] != null) m_visitors[m_visitorIndex].ArriveAtDoor();
+            if (m_visitors[m_visitorIndex] != null) m_visitors[m_visitorIndex].GetComponent<Visitor>().ArriveAtDoor();
         }
 
     }
