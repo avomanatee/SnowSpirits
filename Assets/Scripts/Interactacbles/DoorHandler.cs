@@ -3,6 +3,7 @@ using UnityEngine;
 public class DoorHandler : MonoBehaviour
 {
     [SerializeField] private Animator m_animator;
+    [SerializeField] private GameObject m_gameManager;
     [SerializeField] public bool m_isOpen;
     [SerializeField] private float m_interactCooldown;
     private void Start()
@@ -35,6 +36,7 @@ public class DoorHandler : MonoBehaviour
             m_animator.SetBool("IsOpen", false);
             UpdateCooldown();
         }
+        m_gameManager.GetComponent<GameManager>().SetDoorOpen(m_isOpen);
     }
 
     public bool IsOpen()

@@ -12,36 +12,31 @@ public class GameManager : MonoBehaviour
     [SerializeField] private GameObject m_door;
     [SerializeField] private GameObject m_curtains;
 
+    [SerializeField] private GameObject m_currentVisitor;
+
+    private bool m_isDoorOpen;
     private float m_gameTime;
     private int m_visitorIndex;
     private bool m_visitorEvent;
     private bool m_stopEvents;
+
     void Start()
     {
-        m_gameTime = 0;
+        m_gameTime = 5.0f;
         m_visitorIndex = 0;
         m_visitorEvent = false;
         m_stopEvents = false;
+        m_currentVisitor = m_visitors[0];
+        m_isDoorOpen = false;
     }
 
     // Increment gametime when no events are happening. When an event occurs, go into
     void Update()
     {
-        m_gameTime += Time.deltaTime;
+        //Debug.Log(m_door.gameObject.GetComponent<DoorHandler>().m_isOpen);
+        m_gameTime -= Time.deltaTime;
 
-        if (m_gameTime >= 5.0f && !m_stopEvents)
-        {
-            if (!m_visitorEvent)
-            {
-                m_visitorEvent = true;
-            }
-        }
-
-        while (m_visitorEvent)
-        {
-            if (m_visitors[m_visitorIndex] != null) m_visitors[m_visitorIndex].GetComponent<Visitor>().ArriveAtDoor();
-        }
-
+        if (m_gameTime <= 0.0f && !m_stopEvents) m_currentVisitor.GetComponent<Visitor>().ArriveAtDoor();
     }
 
     public void IncrementVisitorIndex()
@@ -53,8 +48,9 @@ public class GameManager : MonoBehaviour
         }
 
         m_visitorIndex++;
+        m_currentVisitor = m_visitors[m_visitorIndex];
     }
-
+    
     public Transform GetDoorLocation()
     {
         return m_doorLocation;
@@ -72,5 +68,11 @@ public class GameManager : MonoBehaviour
     {
         m_visitorEvent = false;
         m_gameTime = 0.0f;
+    }
+
+    public void SetDoorOpen(bool _isOpen)
+    {
+        m_isDoorOpen = _isOpen;
+        Debug.Log(m_isDoorOpen);
     }
 }

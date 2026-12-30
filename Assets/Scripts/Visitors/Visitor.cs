@@ -3,7 +3,7 @@ using UnityEngine;
 public class Visitor : MonoBehaviour
 {
     // Start is called once before the first execution of Update after the MonoBehaviour is created
-    [SerializeField] private GameManager m_gameManager;
+    [SerializeField] private GameObject m_gameManager;
     [SerializeField] private GameObject m_player;
     [SerializeField] private GameObject m_door;
 
@@ -12,16 +12,24 @@ public class Visitor : MonoBehaviour
     [SerializeField] private int m_evilMeter;
     [SerializeField] private bool m_radioGarble;
     [SerializeField] private bool m_isWinterSpirit;
-    [SerializeField] private Transform m_cabinLocation;
     [SerializeField] private Transform m_doorLocation;
+    public Transform m_visitorCabinLocation;
+    public Transform m_notHerePoint;
+    private float m_doorWaitTime;
+    public enum VisitorStates
+    {
+        NotHere,
+        AtDoor,
+        InHouse
+    }
 
+    public VisitorStates visitorState;
     private bool waitForPlayer;
 
     void Start()
     {
-        m_gameManager = GameObject.Find("GameManager").GetComponent<GameManager>();
-        //m_player = m_gameManager.Player;
-        m_doorLocation = m_gameManager.GetDoorLocation();
+        visitorState = VisitorStates.NotHere;
+        m_doorWaitTime = 10.0f;
     }
 
     // Update is called once per frame
@@ -32,31 +40,40 @@ public class Visitor : MonoBehaviour
 
     public void ArriveAtDoor()
     {
-        if (waitForPlayer) WaitForAnswer();
+        visitorState = VisitorStates.AtDoor;
+        if (waitForPlayer)
+        {
+            WaitForAnswer();
+            return;
+        }
         transform.position = m_doorLocation.position;
         waitForPlayer = true;
     }
 
     public void Reject()
     {
-        m_gameManager.IncrementVisitorIndex();
-        m_gameManager.HandleVisitorEvent();
-        Destroy(gameObject);
-
+        transform.position = m_notHerePoint.position;
+        m_gameManager.GetComponent<GameManager>().IncrementVisitorIndex();
+        m_gameManager.GetComponent<GameManager>().HandleVisitorEvent();
+        visitorState = VisitorStates.NotHere;
     }
 
     public void Accept()
     {
-        transform.position = m_cabinLocation.position;
-        m_gameManager.IncrementVisitorIndex();
-        m_gameManager.HandleVisitorEvent();
+        transform.position = m_visitorCabinLocation.position;
+        m_gameManager.GetComponent<GameManager>().HandleVisitorEvent();
+        m_gameManager.GetComponent<GameManager>().IncrementVisitorIndex();
+        visitorState = VisitorStates.InHouse;
     }
 
     public void WaitForAnswer()
     {
+        m_doorWaitTime -= Time.deltaTime;
+        Debug.Log("IM WAITING>>>");
         if (m_door.GetComponent<DoorHandler>().m_isOpen == true)
         {
             Accept();
         }
+        if (m_doorWaitTime < 0) Reject();
     }
 }
