@@ -49,6 +49,7 @@ public class GameManager : MonoBehaviour
 
         m_visitorIndex++;
         m_currentVisitor = m_visitors[m_visitorIndex];
+        m_gameTime = 5.0f;
     }
     
     public Transform GetDoorLocation()
