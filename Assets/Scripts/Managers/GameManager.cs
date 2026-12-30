@@ -9,6 +9,7 @@ public class GameManager : MonoBehaviour
     [SerializeField] public GameObject Player;
     [SerializeField] private List<GameObject> m_visitors;
     [SerializeField] private List<Transform> m_cameraPoints;
+    [SerializeField] private List<GameObject> m_sittingVisitors;
     [SerializeField] private Transform m_doorLocation;
     [SerializeField] private GameObject m_door;
     [SerializeField] private GameObject m_curtains;
@@ -28,7 +29,8 @@ public class GameManager : MonoBehaviour
     void Start()
     {
         m_gameTime = 5.0f;
-        m_loseCameraDelay = 5.0f;
+        m_cameraIndex = 0;
+        m_loseCameraDelay = 0.0f;
         m_visitorIndex = 0;
         m_visitorEvent = false;
         m_stopEvents = false;
@@ -100,17 +102,14 @@ public class GameManager : MonoBehaviour
     {
         Player.GetComponentInChildren<PlayerCamera>().lockCamera = true;
         Player.GetComponent<PlayerController>().lockMovement = true;
-        Player.GetComponentInChildren<Camera>().transform.position = m_cameraPoints[m_cameraIndex].position;
-        Player.GetComponentInChildren<Camera>().transform.rotation = m_cameraPoints[m_cameraIndex].rotation;
+        m_loseCameraDelay -= Time.deltaTime;
 
-        while (m_loseCameraDelay > 0.0f && m_cameraIndex < 3)
+        if (m_loseCameraDelay <= 0.0f && m_cameraIndex < 3)
         {
-            m_loseCameraDelay -= Time.deltaTime;
-            if (m_loseCameraDelay <= 0.0f && m_cameraIndex < 3)
-            {
-                m_cameraIndex++;
-                m_loseCameraDelay = 5.0f;
-            }
+            Player.GetComponentInChildren<Camera>().transform.position = m_cameraPoints[m_cameraIndex].position;
+            Player.GetComponentInChildren<Camera>().transform.rotation = m_cameraPoints[m_cameraIndex].rotation;
+            m_cameraIndex++;
+            m_loseCameraDelay = 5.0f;
         }
     }
 }
