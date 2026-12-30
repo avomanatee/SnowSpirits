@@ -9,6 +9,7 @@ public class GameManager : MonoBehaviour
     [SerializeField] public GameObject Player;
     [SerializeField] private List<GameObject> m_visitors;
     [SerializeField] private List<Transform> m_cameraPoints;
+    [SerializeField] private List<GameObject> m_sittingVisitors;
     [SerializeField] private Transform m_doorLocation;
     [SerializeField] private GameObject m_door;
     [SerializeField] private GameObject m_curtains;
