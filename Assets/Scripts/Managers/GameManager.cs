@@ -88,14 +88,7 @@ public class GameManager : MonoBehaviour
     {
         if (_index > 0)
         {
-            for (int count = 0; count < _index; count++)
-            {
-                if (!m_sittingVisitors[count].activeInHierarchy)
-                {
-                    m_sittingVisitors[count].SetActive(true);
-                }
-            }
-            m_cabinIndex += _index;
+            m_sittingVisitors[_index - 1].SetActive(true);
         }
         m_visitorEvent = false;
         
