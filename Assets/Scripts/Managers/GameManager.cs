@@ -20,6 +20,7 @@ public class GameManager : MonoBehaviour
     private float m_gameTime;
     private float m_loseCameraDelay;
     private int m_visitorIndex;
+    private int m_cabinIndex;
     private bool m_visitorEvent;
     private bool m_stopEvents;
     private bool m_loseGame;
@@ -30,6 +31,7 @@ public class GameManager : MonoBehaviour
     {
         m_gameTime = 5.0f;
         m_cameraIndex = 0;
+        m_cabinIndex = 0;
         m_loseCameraDelay = 0.0f;
         m_visitorIndex = 0;
         m_visitorEvent = false;
@@ -37,7 +39,7 @@ public class GameManager : MonoBehaviour
         m_isDoorOpen = false;
         m_loseGame = false;
         m_currentVisitor = m_visitors[0];
-        m_logs = 2;
+        m_logs = 10;
     }
 
     // Increment gametime when no events are happening. When an event occurs, go into
@@ -82,9 +84,21 @@ public class GameManager : MonoBehaviour
     {
         return m_curtains;
     }
-    public void HandleVisitorEvent()
+    public void HandleVisitorEvent(int _index = 0)
     {
+        if (_index > 0)
+        {
+            for (int count = 0; count < _index; count++)
+            {
+                if (!m_sittingVisitors[count].activeInHierarchy)
+                {
+                    m_sittingVisitors[count].SetActive(true);
+                }
+            }
+            m_cabinIndex += _index;
+        }
         m_visitorEvent = false;
+        
         m_gameTime = 0.0f;
     }
 

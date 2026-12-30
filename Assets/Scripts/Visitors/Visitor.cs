@@ -10,6 +10,7 @@ public class Visitor : MonoBehaviour
     [SerializeField] private float m_temperature;
     [SerializeField] private int m_logs;
     [SerializeField] private int m_evilMeter;
+    [SerializeField] private int m_sittingIndex;
     [SerializeField] private bool m_radioGarble;
     [SerializeField] private bool m_isWinterSpirit;
     [SerializeField] private Transform m_doorLocation;
@@ -60,9 +61,9 @@ public class Visitor : MonoBehaviour
 
     public void Accept()
     {
-        transform.position = m_visitorCabinLocation.position;
+        transform.position = m_notHerePoint.position;
         m_gameManager.GetComponent<GameManager>().SetLogs(m_logs);
-        m_gameManager.GetComponent<GameManager>().HandleVisitorEvent();
+        m_gameManager.GetComponent<GameManager>().HandleVisitorEvent(m_sittingIndex);
         m_gameManager.GetComponent<GameManager>().IncrementVisitorIndex();
         visitorState = VisitorStates.InHouse;
     }
