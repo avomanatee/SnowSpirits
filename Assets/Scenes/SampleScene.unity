@@ -406,6 +406,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ca88cb39eac77a94c827d1dbd2b2a376, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerController
+  lockMovement: 0
   other: {fileID: 0}
   interactState: 0
   head: {fileID: 922818911}
@@ -1593,7 +1594,7 @@ Transform:
   m_GameObject: {fileID: 842846358}
   serializedVersion: 2
   m_LocalRotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
-  m_LocalPosition: {x: -1.7481341, y: 4.4098544, z: -5.09}
+  m_LocalPosition: {x: -1.7481341, y: 4.4098544, z: -4.94}
   m_LocalScale: {x: 872.5665, y: 1.7992301, z: 454.60178}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -1624,8 +1625,8 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 8b8a8ef117b0c3841a5f0786487d197f, type: 2}
-  - {fileID: 2100000, guid: 8b8a8ef117b0c3841a5f0786487d197f, type: 2}
+  - {fileID: 2100000, guid: 13310839539a94c77ae2c5ff3f7d067e, type: 2}
+  - {fileID: 2100000, guid: 13310839539a94c77ae2c5ff3f7d067e, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -1888,6 +1889,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerCamera
   player: {fileID: 155630465}
+  lockCamera: 0
 --- !u!1 &963616847
 GameObject:
   m_ObjectHideFlags: 0
@@ -3687,11 +3689,11 @@ PrefabInstance:
     - target: {fileID: 327064008815436722, guid: 8f8252583a36651479643f0efb9906fe, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
-      objectReference: {fileID: 2100000, guid: 673ff35aee884044599a7373f5ee212f, type: 2}
+      objectReference: {fileID: 2100000, guid: 8b8a8ef117b0c3841a5f0786487d197f, type: 2}
     - target: {fileID: 327064008815436722, guid: 8f8252583a36651479643f0efb9906fe, type: 3}
       propertyPath: 'm_Materials.Array.data[1]'
       value: 
-      objectReference: {fileID: 2100000, guid: a19af0c050758f1498179fbbab645ae5, type: 2}
+      objectReference: {fileID: 2100000, guid: 8b8a8ef117b0c3841a5f0786487d197f, type: 2}
     - target: {fileID: 466608246689542871, guid: 8f8252583a36651479643f0efb9906fe, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
