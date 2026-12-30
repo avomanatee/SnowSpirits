@@ -4,7 +4,7 @@ public class PlayerController : MonoBehaviour
 {
     private float baseMoveSpeed;
     public enum InteractState { Interacting, Not_Interacting };
-
+    public bool lockMovement;
     [SerializeField] GameObject other; 
     [SerializeField] private InteractState interactState; 
     [SerializeField] private GameObject head;
@@ -14,11 +14,13 @@ public class PlayerController : MonoBehaviour
     {
         baseMoveSpeed = 10.0f;
         Cursor.lockState = CursorLockMode.Locked;
+        lockMovement = false;
     }
 
     // Update is called once per frame
     void Update()
     {
+        if (lockMovement) return;
         //movement
         transform.position += transform.forward * Input.GetAxis("Vertical") * baseMoveSpeed * Time.deltaTime;
         transform.position += transform.right * Input.GetAxis("Horizontal") * baseMoveSpeed * Time.deltaTime;

@@ -61,6 +61,7 @@ public class Visitor : MonoBehaviour
     public void Accept()
     {
         transform.position = m_visitorCabinLocation.position;
+        m_gameManager.GetComponent<GameManager>().SetLogs(m_logs);
         m_gameManager.GetComponent<GameManager>().HandleVisitorEvent();
         m_gameManager.GetComponent<GameManager>().IncrementVisitorIndex();
         visitorState = VisitorStates.InHouse;
