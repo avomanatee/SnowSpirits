@@ -18,6 +18,13 @@ public class DoorHandler : MonoBehaviour
         {
             m_interactCooldown -= Time.deltaTime;
         }
+
+        if (m_isOpen && m_interactCooldown <= 0.0f)
+        {
+            m_isOpen = false;
+            m_animator.SetBool("IsOpen", false);
+            UpdateCooldown();
+        }
     }
     public void Interact()
     {

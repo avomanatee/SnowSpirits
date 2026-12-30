@@ -26,6 +26,7 @@ public class GameManager : MonoBehaviour
     private bool m_loseGame;
     private int m_logs;
     private int m_cameraIndex;
+    private int m_temperature;
 
     void Start()
     {
@@ -98,6 +99,11 @@ public class GameManager : MonoBehaviour
     public void SetLogs(int _logs)
     {
         m_logs += _logs;
+    }
+
+    public void SetTemperature(int _temp)
+    {
+        m_temperature = _temp;
     }
     public void SetDoorOpen(bool _isOpen)
     {
