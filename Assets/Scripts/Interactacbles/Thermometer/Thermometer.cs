@@ -28,4 +28,9 @@ public class Thermometer : MonoBehaviour
         transform.localPosition = new Vector3(transform.localPosition.x, m_thermometerTarget - 2, transform.localPosition.z); // Offset target by minimum location
         transform.localScale = new Vector3(transform.localScale.x, m_thermometerTarget, transform.localScale.z); // Set scale to target 
     }
+
+    public void AddTemperature(int _temp)
+    {
+        m_temperature += _temp;
+    }
 }

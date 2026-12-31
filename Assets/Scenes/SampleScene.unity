@@ -411,6 +411,10 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 257735788}
     - target: {fileID: 3377488334832833362, guid: 238f94aa0d9de1d4aa208ca51343162e, type: 3}
+      propertyPath: m_thermometer
+      value: 
+      objectReference: {fileID: 1538076639}
+    - target: {fileID: 3377488334832833362, guid: 238f94aa0d9de1d4aa208ca51343162e, type: 3}
       propertyPath: m_visitors.Array.size
       value: 9
       objectReference: {fileID: 0}

@@ -13,7 +13,7 @@ public class GameManager : MonoBehaviour
     [SerializeField] private Transform m_doorLocation;
     [SerializeField] private GameObject m_door;
     [SerializeField] private GameObject m_curtains;
-
+    [SerializeField] private GameObject m_thermometer;
     [SerializeField] private GameObject m_currentVisitor;
 
     private bool m_isDoorOpen;
@@ -34,6 +34,7 @@ public class GameManager : MonoBehaviour
         m_cameraIndex = 0;
         m_cabinIndex = 0;
         m_loseCameraDelay = 0.0f;
+        m_temperature = 20;
         m_visitorIndex = 0;
         m_visitorEvent = false;
         m_stopEvents = false;
@@ -57,6 +58,7 @@ public class GameManager : MonoBehaviour
         if (m_gameTime <= 0.0f && !m_stopEvents) m_currentVisitor.GetComponent<Visitor>().ArriveAtDoor();
 
         if (m_logs <= 0) m_loseGame = true;
+        if (m_temperature <= 0) m_loseGame = true;
     }
 
     public void IncrementVisitorIndex()
@@ -85,12 +87,14 @@ public class GameManager : MonoBehaviour
     {
         return m_curtains;
     }
-    public void HandleVisitorEvent(int _index = 0)
+    public void HandleVisitorEvent(int _index = 0, int _temp = 0)
     {
         if (_index > 0)
         {
             m_sittingVisitors[_index - 1].SetActive(true);
         }
+        m_temperature += _temp;
+        m_thermometer.GetComponent<Thermometer>().AddTemperature(_temp);
         m_visitorEvent = false;
         
         m_gameTime = 0.0f;
@@ -99,11 +103,6 @@ public class GameManager : MonoBehaviour
     public void SetLogs(int _logs)
     {
         m_logs += _logs;
-    }
-
-    public void SetTemperature(int _temp)
-    {
-        m_temperature = _temp;
     }
     public void SetDoorOpen(bool _isOpen)
     {
