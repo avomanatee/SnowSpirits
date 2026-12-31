@@ -1,5 +1,6 @@
 using NUnit.Framework;
 using System.Collections.Generic;
+using TMPro;
 using UnityEngine;
 
 public class GameManager : MonoBehaviour
@@ -15,6 +16,8 @@ public class GameManager : MonoBehaviour
     [SerializeField] private GameObject m_curtains;
     [SerializeField] private GameObject m_thermometer;
     [SerializeField] private GameObject m_currentVisitor;
+    [SerializeField] private TMP_Text logsText;
+    [SerializeField] private Transform winPos;
 
     private bool m_isDoorOpen;
     private float m_gameTime;
@@ -24,6 +27,7 @@ public class GameManager : MonoBehaviour
     private bool m_visitorEvent;
     private bool m_stopEvents;
     private bool m_loseGame;
+    private bool m_winGame;
     private int m_logs;
     private int m_cameraIndex;
     private int m_temperature;
@@ -41,7 +45,7 @@ public class GameManager : MonoBehaviour
         m_isDoorOpen = false;
         m_loseGame = false;
         m_currentVisitor = m_visitors[0];
-        m_logs = 10;
+        m_logs = 3;
     }
 
     // Increment gametime when no events are happening. When an event occurs, go into
@@ -53,8 +57,13 @@ public class GameManager : MonoBehaviour
             LoseEvent();
             return;
         }
+        if (m_winGame)
+        {
+            WinEvent();
+            return;
+        }
         m_gameTime -= Time.deltaTime;
-
+        logsText.text = "Logs: " + m_logs;
         if (m_gameTime <= 0.0f && !m_stopEvents) m_currentVisitor.GetComponent<Visitor>().ArriveAtDoor();
 
         if (m_logs <= 0) m_loseGame = true;
@@ -66,12 +75,13 @@ public class GameManager : MonoBehaviour
         if (m_visitors[m_visitorIndex + 1] == null)
         {
             m_stopEvents = true;
+            m_winGame = true;
             return;
         }
 
         m_visitorIndex++;
         m_currentVisitor = m_visitors[m_visitorIndex];
-        m_gameTime = 5.0f;
+        m_gameTime = 30.0f;
     }
     
     public Transform GetDoorLocation()
@@ -124,4 +134,13 @@ public class GameManager : MonoBehaviour
             m_loseCameraDelay = 5.0f;
         }
     }
+
+    private void WinEvent()
+    {
+        Player.GetComponentInChildren<PlayerCamera>().lockCamera = true;
+        Player.GetComponent<PlayerController>().lockMovement = true;
+
+        Player.GetComponentInChildren<Camera>().transform.position = winPos.position;
+    }
+    
 }

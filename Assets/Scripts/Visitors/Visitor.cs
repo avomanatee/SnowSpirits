@@ -47,6 +47,7 @@ public class Visitor : MonoBehaviour
             WaitForAnswer();
             return;
         }
+        m_door.GetComponent<AudioSource>().Play();
         transform.position = m_doorLocation.position;
         waitForPlayer = true;
     }
